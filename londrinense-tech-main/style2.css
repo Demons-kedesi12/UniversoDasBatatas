@@ -1,0 +1,267 @@
+ body{
+background-color: rgb(255, 255, 231);
+
+
+   }
+  
+   #box{
+
+        width:1000px;
+        height: 100px;
+        background-color: #d3cfa9;
+        border-radius: 100px;
+        margin-left: 300px;
+        margin-top: -120px;
+        }
+
+h1{
+            color: #565618;
+            text-align: center;
+                margin-bottom: 100px;
+                font-family: Verdana, Geneva, Tahoma, sans-serif;
+                font-size: 50px;
+}
+                
+img{
+                    width: 100px;              
+}
+                        
+
+        #box2{
+
+            width:700px;
+            height: 70px;
+            background-color: #d3cfa9;
+            border-radius: 900px;
+            margin-left: 450px;
+        margin-bottom: -40px;
+            }
+
+h2{
+                color: #565618;
+                text-align: center;
+                    font-family: Verdana, Geneva, Tahoma, sans-serif;
+                    font-size: 20px;
+                        }
+
+
+
+            #box3{
+                text-align: left;
+                width:1500px;
+                height: 700px;
+                background-color: #dddada;
+                border-radius: 100px;
+            margin-left: 40px;
+                }
+        
+p{
+font-family: 'Times New Roman', Times, serif;
+font-size: 26px;
+text-align: left;
+margin-left: 100px;
+margin-top: 100px;
+}
+
+
+
+
+
+
+.quadrado {
+ width: 30px; 
+  height: 30px; 
+  border: 6px solid black;
+  background-color: transparent; 
+margin-left: 1350px;  
+margin-top: -700px;
+}
+
+.quadrado2 {
+ width: 30px; 
+  height: 30px; 
+  border: 6px solid black;
+  background-color: transparent; 
+margin-left: 1350px;
+margin-top: 90px;
+
+}
+
+.quadrado3 {
+ width: 30px; 
+  height: 30px; 
+  border: 6px solid black;
+  background-color: transparent; 
+margin-left: 1350px;
+margin-top: 90px;
+
+}
+
+.quadrado4 {
+ width: 30px; 
+  height: 30px; 
+  border: 6px solid black;
+  background-color: transparent; 
+margin-left: 1350px;
+margin-top: 90px;
+
+}
+
+.quadrado5 {
+ width: 30px; 
+  height: 30px; 
+  border: 6px solid black;
+  background-color: transparent; 
+margin-left: 1350px;
+margin-top: 90px;
+
+}
+
+.menos{
+height: 25px;
+width: 25px;
+margin-left: 1310px;
+margin-bottom: 100px;
+margin-top: -553px;
+
+}
+
+.menos2{
+height: 25px;
+width: 25px;
+margin-left: 1310px;
+margin-top: -422px;
+}
+.menos3{
+height: 25px;
+width: 25px;
+margin-left: 1310px;
+margin-top: -293px;
+}
+.menos4{
+height: 25px;
+width: 25px;
+margin-left: 1310px;
+margin-top: -165px;
+}
+.menos5{
+height: 25px;
+width: 25px;
+margin-left: 1310px;
+margin-top: -34px;
+}
+
+
+
+
+
+
+
+
+.mais{
+height: 25px;
+width: 25px;
+margin-left: 1400px;
+margin-top: -556px;
+  
+}
+
+.mais2{
+height: 25px;
+width: 25px;
+margin-left: 1400px;
+margin-top: -422px;
+
+}
+
+.mais3{
+height: 25px;
+width: 25px;
+margin-left: 1400px;
+margin-top: -293px;
+
+}
+.mais4{
+height: 25px;
+width: 25px;
+margin-left: 1400px;
+margin-top: -165px;
+
+}
+.mais5{
+height: 25px;
+width: 25px;
+margin-left: 1400px;
+margin-top: -34px;
+
+}
+
+
+
+h3{
+font-size: 25px;
+text-align: center;
+font-family: 'Times New Roman', Times, serif;
+margin-top: 200px;
+margin-bottom: -100px;
+margin-left: -100px;
+}
+
+
+
+#box4{
+
+        width:1000px;
+        height: 100px;
+        background-color: #d3cfa9;
+        border-radius: 100px;
+        text-align: center;
+        margin-left: 300px;
+        margin-top: 160px;
+}
+
+
+
+
+.Cartão{
+ height: 90px;
+width: 90px;
+margin-left: 200px;
+text-align: end;
+margin-top: 230px;
+}
+
+
+.Bat{
+font-family: 'Times New Roman', Times, serif;
+margin-left: 50px;
+margin-top: 40px;
+}
+
+.Crédi{
+font-family: 'Times New Roman', Times, serif;
+margin-left: 500px;
+margin-top: -55px;
+
+}
+
+.Déb{
+font-family: 'Times New Roman', Times, serif;
+margin-left: 800px;
+margin-top: -55px;
+
+}
+
+.Dim{
+font-family: 'Times New Roman', Times, serif;
+margin-left: 1053px;
+margin-top: -55px;
+}
+
+.Pix{
+font-family: 'Times New Roman', Times, serif;
+margin-left: 1400px;
+margin-top: -55px;
+
+
+}
